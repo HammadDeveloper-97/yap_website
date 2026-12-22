@@ -1,0 +1,218 @@
+{
+ "en": {
+  "nav": {
+   "home": "Home",
+   "about": "About Us",
+   "leadership": "Leadership",
+   "objectives": "Our Objectives",
+   "news": "News & Updates",
+   "join": "Join YAP",
+   "contact": "Contact Us",
+   "documents": "Official Documents",
+   "gallery": "Media Gallery",
+   "menu": "Menu",
+   "close": "Close",
+   "language": "اردو",
+   "primary": "Primary navigation",
+   "skip": "Skip to content"
+  },
+  "cta": {
+   "discover": "Discover YAP",
+   "member": "Become a member",
+   "apply": "Apply for membership",
+   "readMore": "Read more",
+   "viewAll": "View all",
+   "download": "Download PDF",
+   "fullProfile": "Read the full profile",
+   "allNews": "All news and updates",
+   "allDocs": "All official documents",
+   "openGallery": "Open the media gallery"
+  },
+  "hero": {
+   "line": [
+    "United for a",
+    "common",
+    "purpose."
+   ]
+  },
+  "news": {
+   "eyebrow": "News & Updates",
+   "title": "Official announcements and updates",
+   "pageIntro": "Official announcements, press releases and notes on activities and events from Youth Alliance Pakistan.",
+   "cats": {
+    "all": "All",
+    "Official Announcements": "Official Announcements",
+    "Press Releases": "Press Releases",
+    "Activities & Events": "Activities & Events"
+   },
+   "search": "Search news",
+   "featured": "Featured",
+   "empty": "No items match your search.",
+   "none": "No updates have been published yet.",
+   "back": "Back to News & Updates",
+   "attachment": "Download the official notification (PDF)",
+   "translationNote": "This item is currently available in English only.",
+   "published": "Published"
+  },
+  "docs": {
+   "eyebrow": "Official Documents",
+   "title": "Official documents",
+   "intro": "Official documents published by Youth Alliance Pakistan. Only genuine documents supplied by the organisation appear here.",
+   "cats": [
+    "Official Prospectus",
+    "Official Notifications",
+    "Policies and Guidelines",
+    "Membership Information",
+    "Annual Reports"
+   ],
+   "empty": "No documents have been published in this category yet.",
+   "annualEmpty": "Annual reports will be published here when available.",
+   "uploaded": "Uploaded"
+  },
+  "gallery": {
+   "eyebrow": "Media Gallery",
+   "title": "Media gallery",
+   "intro": "Authentic photographs supplied by Youth Alliance Pakistan: official events, meetings and conferences, youth activities, press coverage and organisational photographs.",
+   "cats": [
+    "Official events",
+    "Meetings and conferences",
+    "Youth activities",
+    "Press coverage",
+    "Official organisational photographs"
+   ],
+   "empty": "No photographs have been published yet. Official images will appear here once supplied and approved by Youth Alliance Pakistan.",
+   "all": "All"
+  },
+  "contact": {
+   "form": {
+    "name": "Full name",
+    "email": "Email address",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send message",
+    "sending": "Sending…",
+    "ok": "Thank you. Your message has been sent.",
+    "fail": "Your message could not be sent. Please write to the official email address instead.",
+    "invalid": "Please complete every field with valid details.",
+    "wait": "Please wait a moment and try again."
+   }
+  },
+  "footer": {
+   "quick": "Quick links",
+   "contactT": "Contact",
+   "rights": "All rights reserved.",
+   "secretariatShort": "National Secretariat",
+   "notParty": "Not a political party · Not a government institution"
+  },
+  "news404": "This page could not be found.",
+  "goHome": "Return to the homepage"
+ },
+ "ur": {
+  "nav": {
+   "home": "ہوم",
+   "about": "ہمارے بارے میں",
+   "leadership": "قیادت",
+   "objectives": "ہمارے مقاصد",
+   "news": "خبریں اور اپ ڈیٹس",
+   "join": "YAP میں شامل ہوں",
+   "contact": "رابطہ کریں",
+   "documents": "سرکاری دستاویزات",
+   "gallery": "میڈیا گیلری",
+   "menu": "مینو",
+   "close": "بند کریں",
+   "language": "English",
+   "primary": "مرکزی نیویگیشن",
+   "skip": "مواد پر جائیں"
+  },
+  "cta": {
+   "discover": "YAP کو جانیں",
+   "member": "رکن بنیں",
+   "apply": "رکنیت کے لیے درخواست دیں",
+   "readMore": "مزید پڑھیں",
+   "viewAll": "سب دیکھیں",
+   "download": "پی ڈی ایف ڈاؤن لوڈ کریں",
+   "fullProfile": "مکمل تعارف پڑھیں",
+   "allNews": "تمام خبریں اور اپ ڈیٹس",
+   "allDocs": "تمام سرکاری دستاویزات",
+   "openGallery": "میڈیا گیلری کھولیں"
+  },
+  "hero": {
+   "line": [
+    "ایک مشترکہ",
+    "مقصد کے لیے",
+    "متحد۔"
+   ]
+  },
+  "news": {
+   "eyebrow": "خبریں اور اپ ڈیٹس",
+   "title": "سرکاری اعلانات اور اپ ڈیٹس",
+   "pageIntro": "یوتھ الائنس پاکستان کی جانب سے سرکاری اعلانات، پریس ریلیزز اور سرگرمیوں اور تقریبات کی اطلاعات۔",
+   "cats": {
+    "all": "تمام",
+    "Official Announcements": "سرکاری اعلانات",
+    "Press Releases": "پریس ریلیزز",
+    "Activities & Events": "سرگرمیاں اور تقریبات"
+   },
+   "search": "خبریں تلاش کریں",
+   "featured": "نمایاں",
+   "empty": "آپ کی تلاش سے کوئی مواد مطابقت نہیں رکھتا۔",
+   "none": "ابھی تک کوئی اپ ڈیٹ شائع نہیں کی گئی۔",
+   "back": "خبروں اور اپ ڈیٹس پر واپس جائیں",
+   "attachment": "سرکاری نوٹیفکیشن ڈاؤن لوڈ کریں (PDF)",
+   "translationNote": "یہ مواد فی الحال صرف انگریزی میں دستیاب ہے۔",
+   "published": "اشاعت"
+  },
+  "docs": {
+   "eyebrow": "سرکاری دستاویزات",
+   "title": "سرکاری دستاویزات",
+   "intro": "یوتھ الائنس پاکستان کی جانب سے شائع کردہ سرکاری دستاویزات۔ یہاں صرف تنظیم کی فراہم کردہ اصل دستاویزات شامل ہوتی ہیں۔",
+   "cats": [
+    "سرکاری پراسپیکٹس",
+    "سرکاری نوٹیفکیشنز",
+    "پالیسیاں اور رہنما اصول",
+    "رکنیت سے متعلق معلومات",
+    "سالانہ رپورٹس"
+   ],
+   "empty": "اس زمرے میں ابھی کوئی دستاویز شائع نہیں کی گئی۔",
+   "annualEmpty": "سالانہ رپورٹس دستیاب ہونے پر یہاں شائع کی جائیں گی۔",
+   "uploaded": "اپ لوڈ"
+  },
+  "gallery": {
+   "eyebrow": "میڈیا گیلری",
+   "title": "میڈیا گیلری",
+   "intro": "یوتھ الائنس پاکستان کی فراہم کردہ مستند تصاویر: سرکاری تقریبات، اجلاس اور کانفرنسیں، نوجوانوں کی سرگرمیاں، پریس کوریج اور تنظیمی تصاویر۔",
+   "cats": [
+    "سرکاری تقریبات",
+    "اجلاس اور کانفرنسیں",
+    "نوجوانوں کی سرگرمیاں",
+    "پریس کوریج",
+    "سرکاری تنظیمی تصاویر"
+   ],
+   "empty": "ابھی کوئی تصویر شائع نہیں کی گئی۔ یوتھ الائنس پاکستان کی جانب سے فراہمی اور منظوری کے بعد سرکاری تصاویر یہاں نظر آئیں گی۔",
+   "all": "تمام"
+  },
+  "contact": {
+   "form": {
+    "name": "پورا نام",
+    "email": "ای میل ایڈریس",
+    "subject": "موضوع",
+    "message": "پیغام",
+    "send": "پیغام بھیجیں",
+    "sending": "بھیجا جا رہا ہے…",
+    "ok": "شکریہ۔ آپ کا پیغام بھیج دیا گیا ہے۔",
+    "fail": "آپ کا پیغام نہیں بھیجا جا سکا۔ براہِ کرم سرکاری ای میل پر لکھیں۔",
+    "invalid": "براہِ کرم تمام خانے درست معلومات کے ساتھ پُر کریں۔",
+    "wait": "براہِ کرم کچھ دیر انتظار کریں اور دوبارہ کوشش کریں۔"
+   }
+  },
+  "footer": {
+   "quick": "فوری روابط",
+   "contactT": "رابطہ",
+   "rights": "جملہ حقوق محفوظ ہیں۔",
+   "secretariatShort": "قومی سیکرٹریٹ",
+   "notParty": "نہ سیاسی جماعت · نہ سرکاری ادارہ"
+  },
+  "news404": "یہ صفحہ نہیں مل سکا۔",
+  "goHome": "ہوم پیج پر واپس جائیں"
+ }
+}

@@ -1,0 +1,390 @@
+{
+  "org": {
+    "name": "Youth Alliance Pakistan",
+    "descriptor": "An Independent National Youth Organization",
+    "motto": "United for a common purpose.",
+    "supporting": "Every voice matters. Together, we make a difference.",
+    "footerBlurb": "An independent national youth organisation for young Pakistanis who wish to develop leadership, gain organisational experience and take part in public life with integrity. Not a political party. Not a government institution."
+  },
+  "about": {
+    "eyebrow": "About Youth Alliance Pakistan",
+    "homeTitle": "Capable citizens make a stronger country.",
+    "homeBody": [
+      "Youth Alliance Pakistan is an independent national youth organisation. It was created for young people who want more than to watch the future arrive: who want to prepare for it, contribute to it and help to shape it.",
+      "Its purpose is plain: to give young Pakistanis, from every province and every background, a principled platform on which to develop leadership, gain organisational experience and take part in public life with integrity."
+    ],
+    "notice": "YAP is not a political party, is not affiliated with any political party, and is not a government institution. Its loyalty is to the people of Pakistan.",
+    "pageTitle": "About Us",
+    "pageIntro": "An independent national youth organisation, built around a simple idea: capable citizens make a stronger country.",
+    "beginning": {
+      "t": "The Beginning",
+      "p": [
+        "Nations are not shaped only by those who inherit authority. They are shaped by those who choose responsibility.",
+        "Youth Alliance Pakistan was founded on that choice. It is an independent national youth organisation, created for young people who want more than to watch the future arrive: who want to prepare for it, contribute to it and help to shape it.",
+        "Its purpose is plain. To give young Pakistanis, from every province and every background, a principled platform on which to develop leadership, gain organisational experience and take part in public life with integrity. It belongs to no political party. Its loyalty is to the people of Pakistan."
+      ]
+    },
+    "who": {
+      "t": "Who We Are",
+      "p": "Youth Alliance Pakistan is focused on youth empowerment, leadership development, public voice, national unity and constructive social contribution. It is built on voluntary participation and shared principles. It is not a political party and it is not a government institution.",
+      "pillars": [
+        {
+          "title": "Independent",
+          "text": "Not affiliated with any political party. Public questions are judged on evidence and merit."
+        },
+        {
+          "title": "National",
+          "text": "Conceived for the whole of Pakistan, with respect for every region, language and community."
+        },
+        {
+          "title": "Youth-focused",
+          "text": "Designed to develop young people through learning, responsibility and practical participation."
+        }
+      ]
+    },
+    "visionT": "Our Vision",
+    "missionT": "Our Mission",
+    "valuesT": "Our Core Values",
+    "objectivesT": "Our Objectives",
+    "focusT": "Areas of Focus",
+    "voice": {
+      "t": "Every Voice Matters",
+      "lead": "A society grows stronger when its citizens are informed, engaged and heard.",
+      "items": [
+        {
+          "title": "Listening",
+          "text": "to the genuine concerns of ordinary people."
+        },
+        {
+          "title": "Encouraging",
+          "text": "responsible, law-abiding citizenship."
+        },
+        {
+          "title": "Highlighting",
+          "text": "legitimate public demands."
+        },
+        {
+          "title": "Promoting",
+          "text": "awareness through accurate, balanced information."
+        },
+        {
+          "title": "Supporting",
+          "text": "constructive, peaceful advocacy."
+        },
+        {
+          "title": "Encouraging",
+          "text": "accountability from all who hold public responsibility."
+        }
+      ],
+      "assessed": "Every public issue is assessed on",
+      "criteria": [
+        "Merit",
+        "Evidence",
+        "Constitutional principles",
+        "Public interest"
+      ]
+    },
+    "nation": {
+      "t": "One Nation, Many Identities",
+      "lead": "Unity is not uniformity.",
+      "p": [
+        "Pakistan's provinces, regions, languages and traditions form a single, richly varied heritage. A strong nation is one in which every community feels respected, included and valued, and in which cooperation does not require anyone to give up who they are.",
+        "Respect for one another's languages, customs and histories is the foundation of our work. We will not accept prejudice or ridicule on the basis of province, region, language, ethnicity, belief or background."
+      ],
+      "regions": [
+        "Punjab",
+        "Sindh",
+        "Khyber Pakhtunkhwa",
+        "Balochistan",
+        "Gilgit-Baltistan",
+        "Azad Jammu and Kashmir",
+        "Islamabad"
+      ]
+    },
+    "independent": {
+      "t": "Independent Thinking",
+      "quote": "We appreciate good work, regardless of who does it, and speak against wrongdoing, regardless of who is responsible. We do not believe in blind support, unnecessary criticism or personal favouritism. Our loyalty is to truth, justice, public interest and the people of Pakistan.",
+      "cols": [
+        {
+          "title": "Independent",
+          "text": "Youth Alliance Pakistan is not a political party and is not affiliated with any political party. Membership does not require joining or supporting one."
+        },
+        {
+          "title": "Evaluating on merit",
+          "text": "Policies and public matters are judged on their own merits. Truth, accountability, justice and public interest come before every other consideration."
+        }
+      ]
+    },
+    "road": {
+      "t": "The Road Ahead",
+      "lead": "A long road, walked with patience.",
+      "p": [
+        "Youth Alliance Pakistan is built for the long term. Its ambition is to help develop capable, principled individuals who can contribute to society in professional, civic, social and leadership capacities.",
+        "Its members will follow many different paths, in education, business, public service, the professions, the media, the arts and community work. Each is a valid way to serve Pakistan, and every member remains free to pursue their own career and aspirations."
+      ],
+      "steps": [
+        {
+          "title": "Learn",
+          "text": "Knowledge, skills and practical experience."
+        },
+        {
+          "title": "Lead",
+          "text": "Responsibility earned through conduct and effort."
+        },
+        {
+          "title": "Contribute",
+          "text": "Service to society in many different capacities."
+        }
+      ],
+      "note": "Membership is not a route into any political party and carries no guarantee of political success. Participation offers learning and experience. It does not guarantee employment, political positions or leadership appointments. Responsibility is given on the basis of commitment, conduct and merit."
+    }
+  },
+  "vmEyebrow": "Vision and Mission",
+  "visionText": "An informed, capable, united and responsible generation, equipped to contribute to the future of Pakistan.",
+  "visionPoints": [
+    {
+      "title": "Informed",
+      "text": "Young people who seek facts, question responsibly and speak with accuracy."
+    },
+    {
+      "title": "Capable",
+      "text": "Young people with real skills, gained through practice rather than ambition alone."
+    },
+    {
+      "title": "United",
+      "text": "Young people who value Pakistan's diversity and work across every divide."
+    },
+    {
+      "title": "Responsible",
+      "text": "Young people who understand that rights and duties belong together."
+    }
+  ],
+  "missionText": "To provide young people with opportunities for development, leadership training, organisational experience, public engagement, education, awareness and constructive participation.",
+  "missionPoints": [
+    {
+      "title": "Youth development",
+      "text": "Support personal, intellectual and practical growth."
+    },
+    {
+      "title": "Leadership training",
+      "text": "Build leadership through guided learning and teamwork."
+    },
+    {
+      "title": "Organisational experience",
+      "text": "Show how an organisation is planned and held accountable."
+    },
+    {
+      "title": "Public engagement",
+      "text": "Encourage lawful, informed and respectful participation."
+    },
+    {
+      "title": "Education",
+      "text": "Promote learning, skills and intellectual curiosity."
+    },
+    {
+      "title": "Awareness",
+      "text": "Raise awareness of issues that matter to society."
+    },
+    {
+      "title": "Constructive participation",
+      "text": "Channel energy and idealism into productive contribution."
+    }
+  ],
+  "objectives": {
+    "eyebrow": "Our Objectives",
+    "title": "Eight objectives that give practical direction to our mission.",
+    "pageIntro": "The objectives of Youth Alliance Pakistan translate its mission into practical direction. They describe what the organisation works towards.",
+    "items": [
+      {
+        "title": "Youth Empowerment",
+        "text": "Confidence, knowledge and opportunity to shape one’s own future."
+      },
+      {
+        "title": "Leadership Development",
+        "text": "Responsible leadership built through training and practice."
+      },
+      {
+        "title": "Education & Skills",
+        "text": "Learning and abilities useful in study, work and public life."
+      },
+      {
+        "title": "Civic Participation",
+        "text": "Informed, responsible citizenship and a sense of duty."
+      },
+      {
+        "title": "Public Voice",
+        "text": "A respectful platform for legitimate public concerns."
+      },
+      {
+        "title": "National Unity",
+        "text": "Cooperation and respect across regions, languages and communities."
+      },
+      {
+        "title": "Organizational Experience",
+        "text": "Real exposure to planning, coordination and teamwork."
+      },
+      {
+        "title": "Future Leadership",
+        "text": "Capable individuals prepared to serve society in many ways."
+      }
+    ]
+  },
+  "principles": {
+    "eyebrow": "What We Stand For",
+    "title": "Eight principles that guide our conduct, our decisions and our relationships.",
+    "items": [
+      {
+        "title": "Integrity",
+        "text": "We act honestly and consistently, and we keep our word."
+      },
+      {
+        "title": "Unity",
+        "text": "We value what we share and bridge what divides."
+      },
+      {
+        "title": "Responsibility",
+        "text": "We accept the duties that come with participation."
+      },
+      {
+        "title": "Accountability",
+        "text": "We answer for our actions and hold ourselves to fair standards."
+      },
+      {
+        "title": "Independent Thinking",
+        "text": "We weigh evidence and reach our own conclusions."
+      },
+      {
+        "title": "Respect",
+        "text": "We treat every person with dignity, whatever their background."
+      },
+      {
+        "title": "Leadership",
+        "text": "We understand leadership as service and example."
+      },
+      {
+        "title": "Collective Progress",
+        "text": "We measure success by what we achieve together."
+      }
+    ]
+  },
+  "focus": {
+    "eyebrow": "Areas of Focus",
+    "title": "Where we want to make a difference.",
+    "note": "These are intended fields of work, not completed projects. They describe the direction in which Youth Alliance Pakistan intends to engage as it develops, and are not a record of achievements.",
+    "items": [
+      {
+        "title": "Education and skills development",
+        "text": "Learning and skill-building for students and young professionals."
+      },
+      {
+        "title": "Journalism and media awareness",
+        "text": "Accuracy, media literacy and responsible reporting."
+      },
+      {
+        "title": "Youth leadership",
+        "text": "Programmes that build leadership, discipline and confidence."
+      },
+      {
+        "title": "Research and policy discussion",
+        "text": "Evidence-based study of public questions."
+      },
+      {
+        "title": "Social development",
+        "text": "Constructive contributions to social welfare."
+      },
+      {
+        "title": "Community engagement",
+        "text": "Volunteering and cooperation with local communities."
+      },
+      {
+        "title": "Healthcare awareness",
+        "text": "Promoting understanding of public health."
+      },
+      {
+        "title": "National unity and cultural harmony",
+        "text": "Understanding across Pakistan’s regions."
+      },
+      {
+        "title": "Environmental awareness",
+        "text": "Encouraging responsible attitudes to the environment."
+      },
+      {
+        "title": "Constructive public advocacy",
+        "text": "Lawful, reasoned advocacy on legitimate concerns."
+      },
+      {
+        "title": "Employment and opportunities",
+        "text": "Sharing information on pathways to skills and work."
+      }
+    ]
+  },
+  "founder": {
+    "eyebrow": "Message from the Founder & Chairman",
+    "quote": "Ability is found in every community. What is unevenly distributed is opportunity.",
+    "name": "Mirza Muhammad Hammad",
+    "title": "Founder & Chairman",
+    "org": "Youth Alliance Pakistan",
+    "greeting": "Dear Friends,",
+    "excerpt": [
+      "I founded Youth Alliance Pakistan on a conviction I hold firmly: that leadership should never be the privilege of a few. Talent lives in every city, town and village of this country. What does not reach every young person is the opportunity to develop it.",
+      "Leadership, as I understand it, is not a title. It is a habit of conduct. Public service is not an entitlement; it is a duty, earned through effort and demonstrated through example."
+    ],
+    "message": [
+      "I founded Youth Alliance Pakistan on a conviction I hold firmly: that leadership should never be the privilege of a few. Talent lives in every city, town and village of this country. What does not reach every young person is the opportunity to develop it.",
+      "This platform exists to narrow that gap. It offers young people from every background a place to learn, to practise and to serve, and it asks of them what any serious institution must ask: discipline, honesty and a genuine sense of responsibility.",
+      "Leadership, as I understand it, is not a title. It is a habit of conduct. Public service is not an entitlement; it is a duty, earned through effort and demonstrated through example.",
+      "I also believe in independent thinking. A generation that merely repeats what it hears cannot serve a nation well. We will encourage our members to examine facts, to listen to differing views and to form their own judgments with courage and care, while holding fast to what unites us as Pakistanis.",
+      "This is a long-term commitment, made without extravagant promises. I invite those who share our purpose to build it with us, step by step."
+    ]
+  },
+  "leadership": {
+    "eyebrow": "Leadership",
+    "title": "Founder & Chairman",
+    "pageIntro": "Youth Alliance Pakistan operates under the leadership of its Founder & Chairman.",
+    "bio": [
+      "Mirza Muhammad Hammad is the Founder and Chairman of Youth Alliance Pakistan, an independent national platform established with a vision to empower young people, amplify public voices and contribute towards a stronger, more progressive Pakistan.",
+      "He was born in Haroonabad, District Bahawalnagar, Punjab, and belongs to the Mirza Mughal Lohar family. His father is Mirza Abdul Hameed and his grandfather is Mirza Muhammad Yaqoob."
+    ],
+    "educationT": "Education",
+    "education": "Early education in his hometown. Currently pursuing a Bachelor of Science in Computer Science at the University of Central Punjab.",
+    "experienceT": "Organisational experience",
+    "experience": [
+      "He has been actively involved in student leadership and organisational activities. His previous responsibilities include service as President and as Secretary General of Islami Jamiat-e-Talaba, Haroonabad; as President of Islami Jamiat-e-Talaba at the Punjab Group of Colleges, Haroonabad Campus; and as Library In-charge at the IJT office.",
+      "He also serves as Director of Communications at the Mosaic Heritage and Cultural Society, University of Central Punjab, where he contributes to cultural and heritage promotion."
+    ],
+    "professionalT": "Media and professional introduction",
+    "professional": [
+      "He has a strong interest in journalism, current affairs, politics, global affairs, constitutional principles, democracy and human rights. He launched the media platform Mirza Hammad Talks to produce content and pursue that interest, and he also serves as a host at a private television channel."
+    ],
+    "philosophyT": "Leadership philosophy",
+    "philosophy": [
+      "His leadership philosophy emphasises democratic values, unity, independent thinking, public service and opportunities for ordinary people.",
+      "Driven by a belief in unity, service and collective progress, he founded Youth Alliance Pakistan to bring people together, encourage youth participation and create a platform where every individual has the opportunity to be heard."
+    ],
+    "vision": "His vision is simple: a stronger youth, an empowered society and a better Pakistan.",
+    "messageT": "Message from the Founder & Chairman"
+  },
+  "contact": {
+    "eyebrow": "Contact Us",
+    "title": "Contact Youth Alliance Pakistan",
+    "intro": "For enquiries to the organisation, write to the official email address or use the form below.",
+    "emailLabel": "Official email",
+    "secretariat": "The National Secretariat of Youth Alliance Pakistan operates under the leadership of the Founder & Chairman.",
+    "social": "Social media",
+    "handle": "Social media handle"
+  },
+  "join": {
+    "eyebrow": "Join YAP",
+    "title": "Become part of the journey.",
+    "lead": "Youth Alliance Pakistan welcomes young people who share its purpose and principles.",
+    "how": "How to apply",
+    "steps": [
+      "Open the official membership application using the button below.",
+      "Complete the form accurately.",
+      "Submit it. Applications are reviewed by the organisation."
+    ],
+    "notice": "Membership applications are subject to review. Applicants under the age of 18 require parent or guardian consent.",
+    "caution": "Membership is voluntary and does not require joining or supporting any political party. Participation offers learning and experience; it does not guarantee employment, political positions or leadership appointments.",
+    "opens": "The form opens on Google Forms in a new tab."
+  }
+}

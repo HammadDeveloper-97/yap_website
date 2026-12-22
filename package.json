@@ -1,0 +1,37 @@
+{
+  "name": "yap-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official website of Youth Alliance Pakistan (Next.js, bilingual English/Urdu, Git-based CMS)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "test:oauth": "node --experimental-strip-types scripts/test-oauth.mjs",
+    "test:cms": "node --experimental-strip-types scripts/check-cms.mjs",
+    "test:sources": "node --experimental-strip-types scripts/verify-sources.mjs",
+    "qa": "npm run lint && npm run test:oauth && npm run test:cms && npm run test:sources",
+    "test:seo": "node scripts/check-seo.mjs http://localhost:3000"
+  },
+  "dependencies": {
+    "@fontsource/crimson-pro": "^5.3.1",
+    "@fontsource/montserrat": "^5.3.1",
+    "@fontsource/noto-nastaliq-urdu": "^5.3.1",
+    "gray-matter": "^4.0.3",
+    "next": "^14.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remark": "^15.0.1",
+    "remark-html": "^16.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18.18"
+  }
+}

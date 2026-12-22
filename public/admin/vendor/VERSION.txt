@@ -1,0 +1,4 @@
+decap-cms 3.20.0
+Source: npm registry package decap-cms@3.20.0 (dist/decap-cms.js), MIT licence, https://github.com/decaporg/decap-cms
+Self-hosted so the CMS never loads code from a third-party CDN at runtime.
+To upgrade: see docs/CMS-SETUP.md section "Upgrading Decap".

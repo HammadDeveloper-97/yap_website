@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>YAP Content Manager</title>
+<style>body{font-family:system-ui,sans-serif;background:#064E35;color:#fff;margin:0;min-height:100vh;display:grid;place-items:center;padding:1.5rem}
+.box{max-width:640px;background:#fff;color:#16231d;padding:2rem;border-top:5px solid #D5B36A;line-height:1.55}h1{margin-top:0;color:#064E35;font-size:1.4rem}code{background:#f1efe6;padding:.1rem .35rem}li{margin:.3rem 0}</style>
+</head><body>
+<div class="box" id="status"><h1>YAP Content Manager</h1><p>Checking configuration…</p></div>
+<script>window.CMS_MANUAL_INIT = true;</script>
+<!-- Decap CMS 3.20.0, self-hosted (no CDN). Checksum: public/admin/vendor/decap-cms.js.sha256 -->
+<script src="/admin/vendor/decap-cms.js"></script>
+<script>
+(async function () {
+  var box = document.getElementById('status');
+  function show(html) { box.innerHTML = '<h1>YAP Content Manager</h1>' + html; }
+  try {
+    var r = await fetch('/api/cms-config', { cache: 'no-store' });
+    var d = await r.json();
+    if (!d.ready) {
+      show('<p><strong>The content manager is not configured yet, so login is disabled.</strong></p><p>Add these environment variables in Vercel (Project, Settings, Environment Variables), then redeploy:</p><ul>' +
+        d.missing.map(function (m) { return '<li><code>' + m + '</code></li>'; }).join('') + '</ul><p>Step-by-step instructions: <code>docs/CMS-SETUP.md</code> in the project.</p>');
+      return;
+    }
+    d.config.backend.base_url = window.location.origin;
+    box.style.display = 'none';
+    CMS.init({ config: d.config });
+  } catch (e) {
+    show('<p>The configuration could not be loaded. Reload the page, or check the deployment logs.</p>');
+  }
+})();
+</script>
+</body></html>
