@@ -1,6 +1,6 @@
 ---
-title: "**English Title:**  Founder & Chairman Mirza Muhammad Hammad Raises
-  Concerns Over Basic Facilities in District Bahawalnagar"
+title: Founder & Chairman Mirza Muhammad Hammad Raises Concerns Over Basic
+  Facilities in District Bahawalnagar
 title_ur: بانی و چیئرمین مرزا محمد حماد کا ضلع بہاولنگر میں بنیادی سہولیات کی
   عدم دستیابی پر اظہارِ تشویش
 date: 2026-12-24
