@@ -4,10 +4,12 @@ import { Locale } from '@/lib/site';
 import { pageMeta } from '@/lib/meta';
 
 const keys = ['Official Prospectus', 'Official Notifications', 'Policies and Guidelines', 'Membership Information', 'Annual Reports'];
-export function generateMetadata({ params }: { params: { lang: Locale } }) {
+export async function generateMetadata(props: { params: Promise<{ lang: Locale }> }) {
+  const params = await props.params;
   const c = getCopy(params.lang); return pageMeta(params.lang, '/documents', c.docs.title, c.docs.intro);
 }
-export default function Documents({ params }: { params: { lang: Locale } }) {
+export default async function Documents(props: { params: Promise<{ lang: Locale }> }) {
+  const params = await props.params;
   const lang = params.lang; const c = getCopy(lang); const docs = allDocs();
   return (
     <>

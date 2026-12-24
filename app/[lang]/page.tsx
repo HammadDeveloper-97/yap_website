@@ -5,7 +5,8 @@ import { allDocs, allGallery, allNews, fmtDate } from '@/lib/content';
 import { Locale, settings } from '@/lib/site';
 import { pageMeta } from '@/lib/meta';
 
-export function generateMetadata({ params }: { params: { lang: Locale } }) {
+export async function generateMetadata(props: { params: Promise<{ lang: Locale }> }) {
+  const params = await props.params;
   const c = getCopy(params.lang);
   const description = params.lang === 'ur'
     ? `${c.org.descriptor}۔ ${c.org.motto} ${c.org.supporting}`
@@ -13,7 +14,8 @@ export function generateMetadata({ params }: { params: { lang: Locale } }) {
   return pageMeta(params.lang, '', `${c.org.name} | ${c.org.descriptor}`, description);
 }
 
-export default function Home({ params }: { params: { lang: Locale } }) {
+export default async function Home(props: { params: Promise<{ lang: Locale }> }) {
+  const params = await props.params;
   const lang = params.lang; const c = getCopy(lang); const s = settings();
   const L = (p: string) => `/${lang}${p}`;
   const news = allNews().slice(0, 3);

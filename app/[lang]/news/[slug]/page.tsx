@@ -8,14 +8,16 @@ import { pageMeta } from '@/lib/meta';
 export const dynamicParams = false;
 export function generateStaticParams() { return locales.flatMap((lang) => allNews().map((n) => ({ lang, slug: n.slug }))); }
 
-export function generateMetadata({ params }: { params: { lang: Locale; slug: string } }) {
+export async function generateMetadata(props: { params: Promise<{ lang: Locale; slug: string }> }) {
+  const params = await props.params;
   const n = newsBySlug(params.slug); if (!n) return {};
   const t = params.lang === 'ur' && n.title_ur ? n.title_ur : n.title;
   const d = params.lang === 'ur' && n.summary_ur ? n.summary_ur : n.summary;
   return pageMeta(params.lang, `/news/${n.slug}`, t, d);
 }
 
-export default async function Article({ params }: { params: { lang: Locale; slug: string } }) {
+export default async function Article(props: { params: Promise<{ lang: Locale; slug: string }> }) {
+  const params = await props.params;
   const lang = params.lang; const c = getCopy(lang);
   const n = newsBySlug(params.slug); if (!n) notFound();
   const ur = lang === 'ur' && !!n.body_ur;
