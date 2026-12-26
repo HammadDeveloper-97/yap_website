@@ -5,7 +5,7 @@ title_ur: بانی و چیئرمین کی یونیورسٹی آف سینٹرل �
   یوتھ الائنس پاکستان میں شمولیت کی دعوت
 date: 2026-12-24
 category: Activities & Events
-featured: true
+featured: false
 summary: Founder & Chairman Mirza Muhammad Hammad met with young students at the
   University of Central Punjab and invited them to join Youth Alliance Pakistan.
   The students appreciated the initiative and expressed their willingness to
