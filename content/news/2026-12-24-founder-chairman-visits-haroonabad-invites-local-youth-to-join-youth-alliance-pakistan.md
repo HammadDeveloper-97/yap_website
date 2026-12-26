@@ -3,7 +3,7 @@ title: Founder & Chairman Visits Haroonabad, Invites Local Youth to Join Youth
   Alliance Pakistan
 title_ur: بانی و چیئرمین یوتھ الائنس پاکستان کا ہارون آباد کا دورہ، مقامی
   نوجوانوں کو تنظیم میں شمولیت کی دعوت
-date: 2026-12-25
+date: 2026-12-26
 category: Activities & Events
 featured: true
 summary: Founder & Chairman Mirza Muhammad Hammad visited his hometown,
@@ -13,7 +13,7 @@ summary: Founder & Chairman Mirza Muhammad Hammad visited his hometown,
 summary_ur: بانی و چیئرمین مرزا محمد حماد نے اپنے آبائی شہر ہارون آباد کا دورہ
   کیا اور مقامی نوجوانوں سے ملاقات کرتے ہوئے انہیں یوتھ الائنس پاکستان میں
   شمولیت اور ملک کی تعمیر و ترقی میں اپنا مثبت کردار ادا کرنے کی دعوت دی۔
-image: /uploads/175856.png
+image: /uploads/175860.png
 body_ur: >-
   یوتھ الائنس پاکستان کے بانی و چیئرمین مرزا محمد حماد نے تنظیمی روابط کو نچلی
   سطح تک وسعت دینے کے سلسلے میں اپنے آبائی شہر ہارون آباد، ضلع بہاولنگر، پنجاب
