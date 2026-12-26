@@ -5,7 +5,7 @@ title_ur: بانی و چیئرمین مرزا محمد حماد کا ضلع بہ
   عدم دستیابی پر اظہارِ تشویش
 date: 2026-12-24
 category: Press Releases
-featured: true
+featured: false
 summary: Founder & Chairman Mirza Muhammad Hammad has called for urgent and
   effective measures to ensure access to clean drinking water, healthcare,
   education and essential public facilities across all five tehsils of District
