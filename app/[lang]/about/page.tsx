@@ -3,11 +3,13 @@ import { getCopy } from '@/lib/copy';
 import { Locale } from '@/lib/site';
 import { pageMeta } from '@/lib/meta';
 
-export function generateMetadata({ params }: { params: { lang: Locale } }) {
+export async function generateMetadata(props: { params: Promise<{ lang: Locale }> }) {
+  const params = await props.params;
   return pageMeta(params.lang, '/about', getCopy(params.lang).about.pageTitle, getCopy(params.lang).about.pageIntro);
 }
 
-export default function About({ params }: { params: { lang: Locale } }) {
+export default async function About(props: { params: Promise<{ lang: Locale }> }) {
+  const params = await props.params;
   const lang = params.lang; const c = getCopy(lang); const a = c.about;
   return (
     <>

@@ -3,10 +3,12 @@ import { getCopy } from '@/lib/copy';
 import { Locale, settings } from '@/lib/site';
 import { pageMeta } from '@/lib/meta';
 
-export function generateMetadata({ params }: { params: { lang: Locale } }) {
+export async function generateMetadata(props: { params: Promise<{ lang: Locale }> }) {
+  const params = await props.params;
   const c = getCopy(params.lang); return pageMeta(params.lang, '/contact', c.contact.title, c.contact.intro);
 }
-export default function Contact({ params }: { params: { lang: Locale } }) {
+export default async function Contact(props: { params: Promise<{ lang: Locale }> }) {
+  const params = await props.params;
   const c = getCopy(params.lang); const s = settings();
   const socials = ([['Instagram', s.instagram], ['Facebook', s.facebook], ['X', s.x], ['YouTube', s.youtube], ['LinkedIn', s.linkedin], ['TikTok', s.tiktok]] as [string, string | undefined][]).filter(([, u]) => u);
   return (

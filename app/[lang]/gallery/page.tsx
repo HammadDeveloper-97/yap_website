@@ -4,10 +4,12 @@ import { Locale } from '@/lib/site';
 import { pageMeta } from '@/lib/meta';
 
 const keys = ['Official events', 'Meetings and conferences', 'Youth activities', 'Press coverage', 'Official organisational photographs'];
-export function generateMetadata({ params }: { params: { lang: Locale } }) {
+export async function generateMetadata(props: { params: Promise<{ lang: Locale }> }) {
+  const params = await props.params;
   const c = getCopy(params.lang); return pageMeta(params.lang, '/gallery', c.gallery.title, c.gallery.intro);
 }
-export default function Gallery({ params }: { params: { lang: Locale } }) {
+export default async function Gallery(props: { params: Promise<{ lang: Locale }> }) {
+  const params = await props.params;
   const lang = params.lang; const c = getCopy(lang); const items = allGallery();
   return (
     <>

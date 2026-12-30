@@ -2,10 +2,12 @@ import { getCopy } from '@/lib/copy';
 import { Locale, settings } from '@/lib/site';
 import { pageMeta } from '@/lib/meta';
 
-export function generateMetadata({ params }: { params: { lang: Locale } }) {
+export async function generateMetadata(props: { params: Promise<{ lang: Locale }> }) {
+  const params = await props.params;
   const c = getCopy(params.lang); return pageMeta(params.lang, '/join', c.nav.join, c.join.lead);
 }
-export default function Join({ params }: { params: { lang: Locale } }) {
+export default async function Join(props: { params: Promise<{ lang: Locale }> }) {
+  const params = await props.params;
   const c = getCopy(params.lang); const j = c.join; const s = settings();
   return (
     <>

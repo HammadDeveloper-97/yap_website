@@ -2,10 +2,12 @@ import { getCopy } from '@/lib/copy';
 import { Locale } from '@/lib/site';
 import { pageMeta } from '@/lib/meta';
 
-export function generateMetadata({ params }: { params: { lang: Locale } }) {
+export async function generateMetadata(props: { params: Promise<{ lang: Locale }> }) {
+  const params = await props.params;
   const c = getCopy(params.lang); return pageMeta(params.lang, '/leadership', `${c.founder.name}, ${c.founder.title}`, c.leadership.pageIntro);
 }
-export default function Leadership({ params }: { params: { lang: Locale } }) {
+export default async function Leadership(props: { params: Promise<{ lang: Locale }> }) {
+  const params = await props.params;
   const c = getCopy(params.lang); const l = c.leadership; const f = c.founder;
   return (
     <>

@@ -1,6 +1,6 @@
 # Youth Alliance Pakistan: Official Website
 
-Next.js 14 (App Router, TypeScript) · English / Urdu (RTL) · Git-based CMS (Decap 3.20.0, self-hosted) · built for Vercel's free plan.
+Next.js 16 (App Router, TypeScript) · English / Urdu (RTL) · Git-based CMS (Decap 3.20.0, self-hosted) · built for Vercel's free plan.
 
 **Read first:** [docs/STATUS.md](docs/STATUS.md) (what is implemented and tested, and what still needs your accounts) → [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) → [docs/CMS-SETUP.md](docs/CMS-SETUP.md).
 
@@ -11,7 +11,7 @@ npm run dev                 # http://localhost:3000 (redirects to /en)
 npm run build && npm start  # production check
 npm run qa                  # type-check + OAuth tests + CMS-config check + source verification
 ```
-Node 18.18+; `pdftotext` (poppler) is needed only for `npm run test:sources`.
+Node 20.9+; `pdftotext` (poppler) is needed only for `npm run test:sources`.
 
 ## Where things live
 ```
