@@ -216,3 +216,7 @@ html[dir=rtl]{font-size:112.5%}
 .brand>span{min-width:0;width:min-content}
 .brand small{white-space:normal;line-height:1.4}
 .brand b{white-space:nowrap}
+/* Narrow phones: let the site name wrap instead of running under the Menu button */
+@media(max-width:520px){.brand{min-width:0;gap:.6rem}.brand img{flex-shrink:0}.brand>span{width:auto}.brand b{white-space:normal}.burger{flex-shrink:0}}
+/* Very narrow phones: stop long words and the email address from widening the page */
+@media(max-width:360px){.split>*,.ftr .grid>*,.ftr .fb>div{min-width:0}.split a[href^="mailto:"],.ftr a[href^="mailto:"]{overflow-wrap:anywhere;font-size:.88rem}}
