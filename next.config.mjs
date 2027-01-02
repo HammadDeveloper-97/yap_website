@@ -8,6 +8,13 @@ const securityHeaders = [
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  // Withdrawn Constitution drafts: send old links to the Documents page (temporary, reversible).
+  async redirects() {
+    return [
+      { source: '/uploads/yap_proposed_constitution_english.pdf', destination: '/en/documents', permanent: false },
+      { source: '/uploads/yap_proposed_constitution_english_revised.pdf', destination: '/en/documents', permanent: false }
+    ];
+  },
   // Serve the CMS panel at /admin (static file in public/admin).
   async rewrites() {
     return [{ source: '/admin', destination: '/admin/index.html' }];
